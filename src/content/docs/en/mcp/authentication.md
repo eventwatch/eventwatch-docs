@@ -72,6 +72,7 @@ curl https://eventwatch.app/.well-known/oauth-authorization-server
 - The `client_id` URL uses https on the default port (443) and has a path. URLs with an IP address, user info, or a fragment are rejected
 - `redirect_uri` must exactly match a value in the document. Only `localhost` and `127.0.0.1` ignore the port
 - Clients are public (no client secret). PKCE (`S256`) is required
+- Omit `token_endpoint_auth_method` in the document or set it to `none`. A document that names another method is still accepted if `token_endpoint_auth_methods_supported` lists `none`, and the client is treated as public. Client authentication values sent with a token request (such as `client_assertion`) are not verified
 
 ## Scopes
 

@@ -72,6 +72,7 @@ curl https://eventwatch.app/.well-known/oauth-authorization-server
 - `client_id` の URL は https・既定のポート（443）で、パスを持つ形にします。IP アドレス・ユーザー情報・フラグメントを含む URL は受けません
 - `redirect_uri` は文書に書いた値と完全に一致させます。ポートを問わないのは `localhost` と `127.0.0.1` だけです
 - 公開クライアントです（クライアントの秘密は使いません）。PKCE（`S256`）が必須です
+- 文書の `token_endpoint_auth_method` は、省くか `none` にします。ほかの方式を書いた文書も、`token_endpoint_auth_methods_supported` に `none` を挙げていれば受け、公開クライアントとして扱います。トークンの要求に付いたクライアントの認証の値（`client_assertion` など）は確かめません
 
 ## スコープ
 
