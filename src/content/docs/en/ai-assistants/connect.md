@@ -52,7 +52,7 @@ The permission screen (**Allow an AI assistant**) shows the following.
 | Item | Meaning |
 | --- | --- |
 | **Allowing** | The AI assistant you are connecting |
-| **Sends to** | The site you return to after allowing. For Claude, `claude.ai` |
+| **Sends to** | The site you return to after allowing. For Claude, `claude.ai`. For a tool running on your own computer, the port number is shown too, such as `localhost:53682` |
 | **Organizer** | The organizer the drafts are created for. If you belong to more than one, you can choose here |
 | **Logged in as** | The person logged in to EventWatch now |
 
