@@ -71,7 +71,7 @@ EventWatch の MCP サーバーは、次の 8 つのツールを持ちます。�
 
 ### `create_event_draft`
 
-いつも必須なのは `title` です。ほかに、`startAt`（日程が複数なら `occurrenceRanges`）と、オンライン開催でなければ `prefectureCode` が要ります。
+いつも必須なのは `title` と `category` です。ほかに、`startAt`（日程が複数なら `occurrenceRanges`）と、オンライン開催でなければ `prefectureCode` が要ります。
 
 | 入力 | 型 | 内容 |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ EventWatch の MCP サーバーは、次の 8 つのツールを持ちます。�
 | `holdingPeriodNote` | 文字列 | 日程の補足（例: 毎週土曜 10:00〜12:00）。200 字まで |
 | `zoneId` | 文字列 | 時間帯の ID。64 字まで。既定は `Asia/Tokyo` |
 | `description` | 文字列 | 本文（Markdown）。10,000 字まで。画像の記法は断られます |
-| `category` | 整数 | カテゴリーの ID |
+| `category` | 整数（必須） | カテゴリーの ID。資料から決められないときは選ばずに主催者に聞くよう、ツールの説明で AI に伝えています |
 | `prefectureCode` | 整数 | 都道府県の ID（0〜47）。オンライン開催でなければ必須 |
 | `online` | 真偽値 | オンライン開催か |
 | `venueName`・`venueAddress` | 文字列 | 会場名（256 字まで）と住所（512 字まで）。組で送ります |

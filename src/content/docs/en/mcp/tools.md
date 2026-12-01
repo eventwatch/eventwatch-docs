@@ -71,7 +71,7 @@ If the draft was sent back, the reason is included.
 
 ### `create_event_draft`
 
-`title` is always required. You also need `startAt` (or `occurrenceRanges` for multiple dates), and `prefectureCode` unless the event is online.
+`title` and `category` are always required. You also need `startAt` (or `occurrenceRanges` for multiple dates), and `prefectureCode` unless the event is online.
 
 | Input | Type | Meaning |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ If the draft was sent back, the reason is included.
 | `holdingPeriodNote` | string | Note about the schedule (for example, every Saturday 10:00–12:00). Up to 200 characters |
 | `zoneId` | string | Time zone ID. Up to 64 characters. Default `Asia/Tokyo` |
 | `description` | string | Body in Markdown. Up to 10,000 characters. Image syntax is rejected |
-| `category` | integer | Category ID |
+| `category` | integer (required) | Category ID. The tool description tells the AI to ask the organizer instead of choosing one when the source does not make it clear |
 | `prefectureCode` | integer | Prefecture ID (0–47). Required unless the event is online |
 | `online` | boolean | Whether the event is held online |
 | `venueName`, `venueAddress` | string | Venue name (up to 256 characters) and address (up to 512 characters). Send them together |
