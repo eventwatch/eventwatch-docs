@@ -18,7 +18,6 @@
   "パートは `file` と `purpose`（`ownedEventImage`・`ownedEventDescriptionImage`）。投入量は団体ごとに 24 時間 100 件で、超えると 409 です。受け付けない形式・大きさは 400 です。": "The parts are `file` and `purpose` (`ownedEventImage` or `ownedEventDescriptionImage`). Each organization can upload 100 images per 24 hours; beyond that the response is 409. Unsupported formats and sizes return 400.",
   "画像を受け付けました。": "The image was accepted.",
   "画像を投入する": "Upload an image",
-  "キーはヘッダー `X-EW-Api-Key` で送ります（`Authorization` には載せません）。キーが無い・未知・失効済みなら 401、団体が EventWatch に停止されていれば 403（code=organizationSuspended）、Bearer など別の認証と同時に送ると 400 を返します。": "Send the key in the `X-EW-Api-Key` header (not in `Authorization`). Returns 401 if the key is missing, unknown, or revoked; 403 (code=organizationSuspended) if EventWatch has suspended the organization; and 400 if it is sent together with another credential such as Bearer.",
   "API キーの団体を取得する": "Get the API key's organization",
   "プラグインのアンインストールで送ります。掲載は続き、EventWatch の画面で編集できるようになります。投稿が無くても 204 です。そのサイトを送った別のキーが失効せずに残っていれば 403（code=siteBoundToAnotherKey）です。": "Sent when the plugin is uninstalled. Listings continue and become editable on EventWatch. Returns 204 even if there are no posts. Returns 403 (code=siteBoundToAnotherKey) if another key that sent this site has not been revoked.",
   "切り離しました。": "The site was detached.",
